@@ -16,3 +16,5 @@ This library simplify the process of generating a form with the use of **descrip
 The library provides also a ready to use set of services and components for Authentication/Authorisation. Securing your application is much more easy. Others services/components are provided for ease of application development.
 
 # What is a descriptor ?
+
+A descriptor is an object which describes the information used to generated a component (e.g. input, select...)

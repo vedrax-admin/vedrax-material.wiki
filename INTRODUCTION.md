@@ -13,8 +13,6 @@ The library provides mainly the following artefacts \:
 Creating (for instance) a form with Angular is pretty complex (e.g. complexity of the used markups, size of the html, duplicated code, etc.). 
 This library simplify the process of generating a form with the use of **descriptors**. Others components are also generated through descriptors. 
 
-The library provides also a ready to use set of services for Authentication / Authorisation. Secure your application is simplified.
-
-
+The library provides also a ready to use set of services and components for Authentication/Authorisation. Securing your application is much more easy. Others services/components are provided for ease of application development.
 
 # What is a descriptor ?

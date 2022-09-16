@@ -2,7 +2,7 @@ Follow the below steps for building and publishing the **VEDRAX MATERIAL UTILITY
 
 # Build
 
-* Open a command line on vedrax-material/projects/vedrax-material-utility
+* Open a command line on `vedrax-material/projects/vedrax-material-utility`
 
 * Update the **version** in `package.json` if necessary
 

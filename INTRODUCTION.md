@@ -2,4 +2,6 @@ The **VEDRAX MATERIAL UTILITY** project (which is under the _projects_ folder) i
 
 The library provides the following artefacts \:
 
-* Reusable components which are generated via descriptors
+* Reusable components 
+* Reusable services
+* Reusable utility classes

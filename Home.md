@@ -1,4 +1,4 @@
-# VEDRAX MATERIAL UTILITY
+# Vedrax Material Utility
 
 This project (which is under the _projects_ folder) is a reusable library created on top of [Angular Material](https://material.angular.io/). 
 

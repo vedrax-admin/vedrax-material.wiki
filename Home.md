@@ -17,4 +17,4 @@ The library provides also a ready to use set of services and components for Auth
 
 # What is a descriptor ?
 
-A descriptor is an object which describes the information used to generated a component (e.g. input, select...)
+A descriptor is an object which describes the information used to generate components (e.g. input, select...)

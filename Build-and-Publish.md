@@ -10,4 +10,4 @@ Follow the below steps for building and publishing the **VEDRAX MATERIAL UTILITY
 
 # Publishing
 
-* Go to the `dist/` directory and run `npm publish`
+* Go to the `dist/vedrax-material-utility` directory and run `npm publish`

@@ -6,7 +6,7 @@ Follow the below steps for building and publishing the **VEDRAX MATERIAL UTILITY
 
 * Update the **version** in `package.json` if necessary
 
-* Run `nb build vedrax-material-utility` to build the project.
+* Run `nb build` to build the project.
 
 # Publishing
 
